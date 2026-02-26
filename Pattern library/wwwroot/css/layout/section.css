@@ -1,0 +1,30 @@
+﻿
+.section {
+    padding-top: var(--section-padding-md);
+    padding-bottom: var(--section-padding-md);
+}
+
+
+.section--sm {
+    padding-top: var(--section-padding-sm);
+    padding-bottom: var(--section-padding-sm);
+}
+
+.section--lg {
+    padding-top: var(--section-padding-lg);
+    padding-bottom: var(--section-padding-lg);
+}
+
+
+.section--light {
+    background: #ffffff;
+}
+
+.section--muted {
+    background: color-mix(in srgb, var(--color-secondary) 4%, white);
+}
+
+.section--dark {
+    background: var(--color-secondary);
+    color: var(--text-on-dark);
+}

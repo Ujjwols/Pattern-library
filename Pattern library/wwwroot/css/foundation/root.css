@@ -1,0 +1,38 @@
+﻿
+
+:root {
+    --color-primary: #f1592d;
+    --color-secondary: #003044;
+    --text-on-dark: #ffffff;
+    --text-on-light: #111111;
+    --space-1: .25rem;
+    --space-2: .5rem;
+    --space-3: .75rem;
+    --space-4: 1rem;
+    --space-5: 1.5rem;
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-pill: 999px;
+    --font-size-sm: .875rem;
+    --font-size-md: .95rem;
+    --font-family-base: arial;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --transition: transform 0.2s ease, box-shadow 0.2s ease;
+    --surface-bg: #ffffff;
+    --border-subtle: rgba(0, 0, 0, .12);
+    --border-strong: rgba(0, 0, 0, .18);
+    --text-muted: rgba(0, 0, 0, .75);
+    --focus-ring: color-mix(in srgb, var(--color-primary) 22%, transparent);
+    --focus-border: color-mix(in srgb, var(--color-primary) 55%, var(--border-strong));
+    --container-sm: 720px;
+    --container-md: 960px;
+    --container-lg: 1140px;
+    --container-xl: 1320px;
+    --section-padding-sm: 3rem;
+    --section-padding-md: 4rem;
+    --section-padding-lg: 6rem;
+    --grid-gap-sm: var(--space-3);
+    --grid-gap-md: var(--space-4);
+    --grid-gap-lg: var(--space-5);
+}

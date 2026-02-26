@@ -1,0 +1,72 @@
+﻿
+.btn {
+    --btn-bg: var(--color-primary);
+    --btn-text: var(--text-on-dark);
+    --btn-padding-y: .6rem;
+    --btn-padding-x: 1.1rem;
+    --btn-border-width: 1px;
+    --btn-border-color: transparent;
+    --btn-radius: var(--radius-md);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    background: var(--btn-bg);
+    color: var(--btn-text);
+    border: var(--btn-border-width) solid var(--btn-border-color);
+    border-radius: var(--btn-radius);
+    padding: var(--btn-padding-y) var(--btn-padding-x);
+    font-size: var(--font-size-md);
+    font-weight: var(--font-weight-bold);
+    cursor: pointer;
+    text-decoration: none;
+    transition: var(--transition);
+    user-select: none;
+    white-space: nowrap;
+}
+
+    .btn:hover {
+        transform: translateY(-2px);
+    }
+
+    .btn:active {
+        transform: translateY(0);
+        
+    }
+    .btn:focus-visible {
+        outline: 2px solid color-mix(in srgb, var(--btn-bg) 55%, white);
+        outline-offset: 2px;
+    }
+
+    .btn[disabled],
+    .btn.is-disabled {
+        opacity: .6;
+        cursor: not-allowed;
+        transform: none;
+        pointer-events: none;
+    }
+
+.btn--pill {
+    --btn-radius: var(--radius-pill);
+}
+
+.btn--link {
+    background: transparent;
+    border-color: transparent;
+    --btn-text: var(--color-primary);
+    padding: 0;
+    font-weight: var(--font-weight-semibold);
+    text-decoration: underline;
+    text-underline-offset: .2em;
+}
+
+.btn--primary {
+    --btn-bg: var(--color-primary);
+    --btn-text: var(--text-on-dark);
+}
+
+.btn--secondary {
+    --btn-bg: var(--color-secondary);
+    --btn-text: var(--text-on-dark);
+}
+

@@ -1,0 +1,39 @@
+﻿.breadcrumb {
+    --bc-bg: var(--color-secondary);
+    --bc-gap: .45rem;
+    --bc-font-size: .95rem;
+    --bc-padding-y: .7rem;
+    --bc-link-color: #ffffff;
+    --bc-sep-color: rgba(255,255,255,.7);
+    --bc-hover-color: var(--color-info);
+    --bc-current-color: var(--color-primary);
+    background: var(--bc-bg);
+    padding: var(--bc-padding-y) 0;
+}
+
+.breadcrumb-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--bc-gap);
+    font-size: var(--bc-font-size);
+}
+
+.breadcrumb-link {
+    color: var(--bc-link-color);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+    .breadcrumb-link:hover {
+        color: var(--bc-hover-color);
+    }
+
+.breadcrumb-sep {
+    color: var(--bc-sep-color);
+}
+
+.breadcrumb-current {
+    color: var(--bc-current-color);
+    font-weight: 600;
+}

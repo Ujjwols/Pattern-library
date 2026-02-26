@@ -1,0 +1,120 @@
+D:\dotnet\Pattern library\Pattern library\bin\Debug\net10.0\appsettings.Development.json
+D:\dotnet\Pattern library\Pattern library\bin\Debug\net10.0\appsettings.json
+D:\dotnet\Pattern library\Pattern library\bin\Debug\net10.0\Pattern library.staticwebassets.runtime.json
+D:\dotnet\Pattern library\Pattern library\bin\Debug\net10.0\Pattern library.staticwebassets.endpoints.json
+D:\dotnet\Pattern library\Pattern library\bin\Debug\net10.0\Pattern library.exe
+D:\dotnet\Pattern library\Pattern library\bin\Debug\net10.0\Pattern library.deps.json
+D:\dotnet\Pattern library\Pattern library\bin\Debug\net10.0\Pattern library.runtimeconfig.json
+D:\dotnet\Pattern library\Pattern library\bin\Debug\net10.0\Pattern library.dll
+D:\dotnet\Pattern library\Pattern library\bin\Debug\net10.0\Pattern library.pdb
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\Pattern library.GeneratedMSBuildEditorConfig.editorconfig
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\Pattern library.AssemblyInfoInputs.cache
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\Pattern library.AssemblyInfo.cs
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\Pattern library.csproj.CoreCompileInputs.cache
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\Pattern library.MvcApplicationPartsAssemblyInfo.cache
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\Pattern library.RazorAssemblyInfo.cache
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\Pattern library.RazorAssemblyInfo.cs
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\scopedcss\bundle\Pattern library.styles.css
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\scopedcss\projectbundle\Pattern library.bundle.scp.css
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\k5p6qv01zm-{0}-61n19gt1b8-61n19gt1b8.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\u524ve9zoe-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\tyjezk3ybl-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\m1tjnc2n7c-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\3oeetydo3g-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\9tvhjbga2z-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\s5rpgb00pj-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\spxle5da9z-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\yi4cmo274z-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\5wtzu1j8a1-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\1rnv9g3b6x-{0}-ub07r2b239-ub07r2b239.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\u5ouakf6d9-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\fcnf9b1qlc-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\s4qw7b427t-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\60mrlipuc4-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\9qfgu7sf7u-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\sbzjsqxt8q-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\4uhdtn3enc-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\r0q2a9uo47-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\ys5seemmu6-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\g28w8ayt9v-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\9z8z7nw4nb-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\nddf76p57b-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\m36jyalt8h-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\k05vuf4l26-{0}-06098lyss8-06098lyss8.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\0xpyb26hm1-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\3dkjotq4a7-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\moiv9ofse6-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\4019pro06k-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\0i660h1bo1-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\ttwpx9p9cy-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\yebnn31ylf-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\riuen89dfd-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\macxm6m9uj-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\kmittz2ic2-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\zaf79aksxq-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\qtn5hf8db3-{0}-493y06b0oq-493y06b0oq.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\oeo8636bqo-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\ub3xzox8p3-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\f7kkejn1yw-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\2qkosivlp7-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\fv9wnsa7lc-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\kay4kbrinz-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\w66vf8ecy0-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\mmrtjzhtrn-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\zwbn14oig8-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\uwe1asgjyg-{0}-47otxtyo56-47otxtyo56.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\76893z0xrw-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\wu5h5z8592-{0}-356vix0kms-356vix0kms.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\tf3stjy3sy-{0}-83jwlth58m-83jwlth58m.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\no5viu0r3d-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\u0m1zl6imd-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\033itu2oia-{0}-ag7o75518u-ag7o75518u.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\rc7z1jwkjt-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\a3deceuine-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\vb6aka1v8h-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\9u1lji78r8-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\hhvurn9bbw-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\9w2mgdptge-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\6s001vflk6-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\hxzhos637r-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\mr7fxlbq8j-{0}-kacxhkadtm-kacxhkadtm.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\kw8bn5rwjn-{0}-kacxhkadtm-kacxhkadtm.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\staticwebassets.build.json
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\staticwebassets.development.json
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\swae.build.ex.cache
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\Pattern library.dll
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\refint\Pattern library.dll
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\Pattern library.pdb
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\Pattern library.genruntimeconfig.cache
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\ref\Pattern library.dll
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\voztw7r48g-{0}-qhmjw1h1r3-qhmjw1h1r3.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\0ce1uvcwp7-{0}-5ipweew5fc-5ipweew5fc.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\ob8rlmimkk-{0}-i8onxo7dn6-i8onxo7dn6.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\gra3d0prxx-{0}-3r8b2a0bt1-3r8b2a0bt1.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\ya2bzaayhw-{0}-ku7iaojj65-ku7iaojj65.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\bxwwodwhwp-{0}-ygnho2tw10-ygnho2tw10.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\xu3ef85z6s-{0}-a353cfj894-a353cfj894.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\p704jk457n-{0}-0o5q0c0b4f-0o5q0c0b4f.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\wcep7okrtn-{0}-q10f1v7j7q-q10f1v7j7q.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\nnvfjlxtjq-{0}-pgg0brl43f-pgg0brl43f.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\wyjxxcdzv6-{0}-6d3wgep26s-6d3wgep26s.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\wqcf1qu18x-{0}-4cbkzue0h4-4cbkzue0h4.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\3x000fxcbv-{0}-65sxmbyp5n-65sxmbyp5n.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\z7pq1kmybz-{0}-gy5ysqb0hu-gy5ysqb0hu.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\cemho3imz7-{0}-ewthlb4e9h-ewthlb4e9h.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\6yaaq6szp8-{0}-g7kzsk2p6a-g7kzsk2p6a.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\4qgponove7-{0}-4lctw550zf-4lctw550zf.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\h44kucoee1-{0}-7r4pp12u9r-7r4pp12u9r.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\4l0fkp1p2p-{0}-f44e1rg099-f44e1rg099.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\tl8ie3yplh-{0}-w8t6gi5ofa-w8t6gi5ofa.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\g8z5c4g1v3-{0}-xg2vu088db-xg2vu088db.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\4nxc4v3rr1-{0}-dme3bqus0i-dme3bqus0i.gz
+D:\dotnet\Pattern library\Pattern library\obj\Debug\net10.0\compressed\bea5qmnjwr-{0}-mc1t71eu1b-mc1t71eu1b.gz

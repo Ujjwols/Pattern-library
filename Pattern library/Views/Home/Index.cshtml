@@ -1,0 +1,852 @@
+﻿
+<section class="sg-section">
+    <h1>Buttons</h1>
+
+    <h2>Variants</h2>
+
+    <div class="sg-row">
+        <button class="btn btn--primary">Primary</button>
+        <button class="btn btn--secondary">Secondary</button>
+        <button class="btn btn--link">Link</button>
+    </div>
+
+    <h3>HTML</h3>
+
+    <pre class="sg-code"><code>
+&lt;button class="btn btn--primary"&gt;Primary&lt;/button&gt;
+&lt;button class="btn btn--secondary"&gt;Secondary&lt;/button&gt;
+&lt;button class="btn btn--link"&gt;Link&lt;/button&gt;
+    </code></pre>
+
+    <h2>Using Anchor (&lt;a&gt;) as Button</h2>
+
+    <div class="sg-row">
+        <a href="#" class="btn btn--primary">Primary Link</a>
+        <a href="#" class="btn btn--secondary">Secondary Link</a>
+    </div>
+
+    <h3>HTML</h3>
+
+    <pre class="sg-code"><code>
+&lt;a href="#" class="btn btn--primary"&gt;Primary Link&lt;/a&gt;
+&lt;a href="#" class="btn btn--secondary"&gt;Secondary Link&lt;/a&gt;
+    </code></pre>
+
+    <h2>Modifiers</h2>
+
+    <div class="sg-row">
+        <button class="btn btn--primary btn--pill">Pill</button>
+        <button class="btn btn--primary" disabled>Disabled</button>
+    </div>
+
+    <h3>HTML</h3>
+
+    <pre class="sg-code"><code>
+&lt;button class="btn btn--primary btn--pill"&gt;Pill&lt;/button&gt;
+&lt;button class="btn btn--primary" disabled&gt;Disabled&lt;/button&gt;
+    </code></pre>
+</section>
+
+
+<section class="sg-section">
+    <h1>Breadcrumb</h1>
+
+    <h2>Preview</h2>
+
+    <section class="breadcrumb">
+        <div class="container">
+            <nav class="breadcrumb-wrap" aria-label="breadcrumb">
+                <a class="breadcrumb-link" href="#">Home</a>
+                <span class="breadcrumb-sep">›</span>
+                <a class="breadcrumb-link" href="#">Pages</a>
+                <span class="breadcrumb-sep">›</span>
+                <span class="breadcrumb-current">Contact</span>
+            </nav>
+        </div>
+    </section>
+
+    <h2>HTML</h2>
+
+    <pre class="sg-code"><code>
+&lt;section class="breadcrumb"&gt;
+  &lt;div class="container"&gt;
+    &lt;nav class="breadcrumb-wrap" aria-label="breadcrumb"&gt;
+      &lt;a class="breadcrumb-link" href="#"&gt;Home&lt;/a&gt;
+      &lt;span class="breadcrumb-sep"&gt;›&lt;/span&gt;
+      &lt;a class="breadcrumb-link" href="#"&gt;Pages&lt;/a&gt;
+      &lt;span class="breadcrumb-sep"&gt;›&lt;/span&gt;
+      &lt;span class="breadcrumb-current"&gt;Contact&lt;/span&gt;
+    &lt;/nav&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+    </code></pre>
+</section>
+
+
+
+
+<section class="sg-section">
+    <h1>Form</h1>
+
+    <h2>Preview</h2>
+
+    <section class="form">
+        <div class="form-card">
+            <form method="post" class="form-grid">
+
+                <div class="form-group form-col-6">
+                    <label class="form-label" for="FullName">Full Name*</label>
+                    <input class="form-control" id="FullName" name="FullName" type="text" required />
+                </div>
+
+                <div class="form-group form-col-6">
+                    <label class="form-label" for="Email">Email*</label>
+                    <input class="form-control" id="Email" name="Email" type="email" required />
+                </div>
+
+                <div class="form-group form-col-6">
+                    <label class="form-label" for="Phone">Phone number*</label>
+                    <input class="form-control" id="Phone" name="Phone" type="tel" required />
+                </div>
+
+                <div class="form-group form-col-6">
+                    <label class="form-label" for="Subject">Subject*</label>
+                    <input class="form-control" id="Subject" name="Subject" type="text" required />
+                </div>
+
+                <div class="form-group form-col-12">
+                    <label class="form-label" for="Message">Message</label>
+                    <textarea class="form-control" id="Message" name="Message" rows="5"></textarea>
+                </div>
+
+                <div class="form-group form-col-12 form-submit-group">
+                    <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+                </div>
+
+            </form>
+        </div>
+    </section>
+
+    <h2>HTML</h2>
+
+    <pre class="sg-code"><code>
+&lt;section class=&quot;form&quot;&gt;
+  &lt;div class=&quot;form-card&quot;&gt;
+    &lt;form method=&quot;post&quot; class=&quot;form-grid&quot;&gt;
+
+      &lt;div class=&quot;form-group form-col-6&quot;&gt;
+        &lt;label class=&quot;form-label&quot; for=&quot;FullName&quot;&gt;Full Name*&lt;/label&gt;
+        &lt;input class=&quot;form-control&quot; id=&quot;FullName&quot; name=&quot;FullName&quot; type=&quot;text&quot; required /&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;form-group form-col-6&quot;&gt;
+        &lt;label class=&quot;form-label&quot; for=&quot;Email&quot;&gt;Email*&lt;/label&gt;
+        &lt;input class=&quot;form-control&quot; id=&quot;Email&quot; name=&quot;Email&quot; type=&quot;email&quot; required /&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;form-group form-col-6&quot;&gt;
+        &lt;label class=&quot;form-label&quot; for=&quot;Phone&quot;&gt;Phone number*&lt;/label&gt;
+        &lt;input class=&quot;form-control&quot; id=&quot;Phone&quot; name=&quot;Phone&quot; type=&quot;tel&quot; required /&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;form-group form-col-6&quot;&gt;
+        &lt;label class=&quot;form-label&quot; for=&quot;Subject&quot;&gt;Subject*&lt;/label&gt;
+        &lt;input class=&quot;form-control&quot; id=&quot;Subject&quot; name=&quot;Subject&quot; type=&quot;text&quot; required /&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;form-group form-col-12&quot;&gt;
+        &lt;label class=&quot;form-label&quot; for=&quot;Message&quot;&gt;Message&lt;/label&gt;
+        &lt;textarea class=&quot;form-control&quot; id=&quot;Message&quot; name=&quot;Message&quot; rows=&quot;5&quot;&gt;&lt;/textarea&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;form-group form-col-12 form-submit-group&quot;&gt;
+        &lt;button type=&quot;submit&quot; class=&quot;btn btn-primary form-submit&quot;&gt;Send Message&lt;/button&gt;
+      &lt;/div&gt;
+
+    &lt;/form&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+    </code></pre>
+</section>
+
+
+
+<section class="sg-section">
+    <h1>Card</h1>
+
+    <h2>Preview</h2>
+
+    <section class="card-list grid grid--3 grid-gap-lg">
+
+        <article class="card">
+            <div class="card-media">
+                <img src="~/images/cakes-_-mvic.webp"
+                     alt="Sample Image"
+                     class="card-img">
+            </div>
+
+            <div class="card-content">
+                <h3 class="card-title">Card Title</h3>
+                <p class="card-desc">
+                    This is a reusable card component built using the design system tokens.
+                    It supports images, content, and action buttons.
+                </p>
+                <a href="#" class="btn btn--primary">Learn More</a>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-media">
+                <img src="~/images/"
+                     alt="Sample Image"
+                     class="card-img">
+            </div>
+
+            <div class="card-content">
+                <h3 class="card-title">Another Card</h3>
+                <p class="card-desc">
+                    Cards are fully responsive and adapt from 1 column to 3 columns.
+                </p>
+                <a href="#" class="btn btn--primary">Learn More</a>
+            </div>
+        </article>
+        <article class="card">
+            <div class="card-media">
+                <img src="~/images/"
+                     alt="Sample Image"
+                     class="card-img">
+            </div>
+
+            <div class="card-content">
+                <h3 class="card-title">Another Card</h3>
+                <p class="card-desc">
+                    Cards are fully responsive and adapt from 1 column to 3 columns.
+                </p>
+                <a href="#" class="btn btn--primary">Learn More</a>
+            </div>
+        </article>
+
+    </section>
+
+    <h2>HTML</h2>
+
+<pre class="sg-code"><code>
+&lt;section class="card-list"&gt;
+
+  &lt;article class="card"&gt;
+    &lt;div class="card-media"&gt;
+      &lt;img src="image.webp" alt="" class="card-img"&gt;
+    &lt;/div&gt;
+
+    &lt;div class="card-content"&gt;
+      &lt;h3 class="card-title"&gt;Card Title&lt;/h3&gt;
+      &lt;p class="card-desc"&gt;
+        Card description text goes here.
+      &lt;/p&gt;
+      &lt;a href="#" class="btn btn--primary"&gt;Learn More&lt;/a&gt;
+    &lt;/div&gt;
+  &lt;/article&gt;
+
+&lt;/section&gt;
+</code></pre>
+
+</section>
+
+
+<section class="sg-section">
+    <h1>Dropdown</h1>
+    <h2>Simple</h2>
+
+    <div class="dropdown-container">
+        <ul class="dropdown-menu-list">
+
+            <li class="dropdown-menu-item dropdown">
+                <a class="dropdown-link dropdown-toggle" href="#" role="button"
+                   data-bs-toggle="dropdown" aria-expanded="false">
+                    Admissions
+                </a>
+
+                <ul class="dropdown-submenu simple-menu dropdown-anim">
+                    <li><a class="dropdown-submenu-item" href="#">Admission Form</a></li>
+                    <li><a class="dropdown-submenu-item" href="#">Requirements</a></li>
+                </ul>
+            </li>
+
+        </ul>
+    </div>
+
+    <h2>HTML</h2>
+    <pre class="sg-code"><code>
+&lt;li class=&quot;dropdown-menu-item dropdown&quot;&gt;
+  &lt;a class=&quot;dropdown-link dropdown-toggle&quot; href=&quot;#&quot;&gt;Admissions&lt;/a&gt;
+  &lt;ul class=&quot;dropdown-submenu simple-menu dropdown-anim&quot;&gt;
+    &lt;li&gt;&lt;a class=&quot;dropdown-submenu-item&quot; href=&quot;#&quot;&gt;Admission Form&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/li&gt;
+    </code></pre>
+</section>
+
+
+
+
+<section class="sg-section">
+    <h1>Checkbox</h1>
+
+    <h2>Preview</h2>
+
+    <div class="sg-row">
+        <div class="checkbox">
+            <input class="checkbox-input" type="checkbox" id="checkDefault">
+            <label class="checkbox-label" for="checkDefault">Default checkbox</label>
+        </div>
+
+        <div class="checkbox">
+            <input class="checkbox-input" type="checkbox" id="checkChecked" checked>
+            <label class="checkbox-label" for="checkChecked">Checked checkbox</label>
+        </div>
+    </div>
+
+    <h3>HTML</h3>
+
+    <pre class="sg-code"><code>
+&lt;div class="checkbox-"&gt;
+  &lt;input class="checkbox-input" type="checkbox" id="checkDefault"&gt;
+  &lt;label class="checkbox__label" for="checkDefault"&gt;Default checkbox&lt;/label&gt;
+&lt;/div&gt;
+
+&lt;div class="checkbox"&gt;
+  &lt;input class="checkbox-input" type="checkbox" id="checkChecked" checked&gt;
+  &lt;label class=".checkbox-label" for="checkChecked"&gt;Checked checkbox&lt;/label&gt;
+&lt;/div&gt;
+  </code></pre>
+</section>
+
+
+
+<section class="sg-section">
+    <h1>Topbar</h1>
+
+    <h2>Preview</h2>
+
+    <div class="topbar">
+        <div class="container cotainer--lg">
+            <div class="topbar-inner">
+
+                <ul class="topbar-links">
+                    <li><a href="#">Pearson PTE</a></li>
+                    <li><a href="#">PTE Guide</a></li>
+                    <li><a href="#" target="_blank" rel="noopener">Login (LMS)</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Events</a></li>
+                    <li><a href="#">Videos</a></li>
+                </ul>
+
+                <ul class="topbar-social">
+                    <li>
+                        <a href="#" class="social-link" aria-label="Facebook" title="Facebook">
+                            <span class="social-icon" aria-hidden="true">f</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="social-link" aria-label="Instagram" title="Instagram">
+                            <span class="social-icon" aria-hidden="true">ig</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="social-link" aria-label="LinkedIn" title="LinkedIn">
+                            <span class="social-icon" aria-hidden="true">in</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="social-link" aria-label="YouTube" title="YouTube">
+                            <span class="social-icon" aria-hidden="true">yt</span>
+                        </a>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+    </div>
+
+    <h3>HTML</h3>
+
+    <pre class="sg-code"><code>
+&lt;div class="topbar"&gt;
+  &lt;div class="container"&gt;
+    &lt;div class="topbar-inner"&gt;
+
+      &lt;ul class="topbar-links"&gt;
+        &lt;li&gt;&lt;a href="#"&gt;Pearson PTE&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#"&gt;PTE Guide&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#" target="_blank" rel="noopener"&gt;Login (LMS)&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#"&gt;Blog&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#"&gt;Events&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#"&gt;Videos&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+
+      &lt;ul class="topbar-social"&gt;
+        &lt;li&gt;&lt;a href="#" class="social-link" aria-label="Facebook" title="Facebook"&gt;&lt;span class="social-icon" aria-hidden="true"&gt;f&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#" class="social-link" aria-label="Instagram" title="Instagram"&gt;&lt;span class="social-icon" aria-hidden="true"&gt;ig&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#" class="social-link" aria-label="LinkedIn" title="LinkedIn"&gt;&lt;span class="social-icon" aria-hidden="true"&gt;in&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#" class="social-link" aria-label="YouTube" title="YouTube"&gt;&lt;span class="social-icon" aria-hidden="true"&gt;yt&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+  </code></pre>
+</section>
+
+
+<section class="sg-section">
+    <h1>Navbar</h1>
+
+    <h2>Preview</h2>
+
+    <header class="pl-header">
+        <nav class="pl-navbar">
+            <div class="pl-navbar-inner">
+
+                <!-- Logo -->
+                <a href="#" class="pl-navbar-brand">
+                    <img src="/images/logo.png" alt="Logo" class="pl-brand-logo">
+                </a>
+
+                <!-- Navigation Links -->
+                <ul class="pl-navbar-nav">
+                    <li class="pl-nav-item">
+                        <a href="#" class="pl-nav-link">Home</a>
+                    </li>
+                    <li class="pl-nav-item">
+                        <a href="#" class="pl-nav-link">About</a>
+                    </li>
+                    <li class="pl-nav-item">
+                        <a href="#" class="pl-nav-link">Programs</a>
+                    </li>
+                    <li class="pl-nav-item">
+                        <a href="#" class="pl-nav-link">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- CTA Button -->
+                <div class="pl-navbar-cta">
+                    <a href="#" class="btn btn--primary btn--pill">Apply Now</a>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <h3>HTML</h3>
+
+    <pre class="sg-code"><code>
+&lt;header class="pl-header"&gt;
+  &lt;nav class="pl-navbar"&gt;
+    &lt;div class="pl-navbar-inner"&gt;
+
+      &lt;a href="#" class="pl-navbar-brand"&gt;
+        &lt;img src="logo.png" alt="Logo" class="pl-brand-logo"&gt;
+      &lt;/a&gt;
+
+      &lt;ul class="pl-navbar-nav"&gt;
+        &lt;li class="pl-nav-item"&gt;&lt;a href="#" class="pl-nav-link"&gt;Home&lt;/a&gt;&lt;/li&gt;
+        &lt;li class="pl-nav-item"&gt;&lt;a href="#" class="pl-nav-link"&gt;About&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+
+      &lt;div class="pl-navbar-cta"&gt;
+        &lt;a href="#" class="btn btn--primary btn--pill"&gt;Apply Now&lt;/a&gt;
+      &lt;/div&gt;
+
+    &lt;/div&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;
+  </code></pre>
+</section>
+
+
+<section class="sg-section">
+    <h1>Carousel</h1>
+
+    <h2>Preview</h2>
+
+    <section class="pl-carousel" aria-label="Image carousel">
+        <!-- Slides -->
+        <div class="pl-carousel__viewport">
+            <figure class="pl-carousel__slide" id="slide-1">
+                <img class="pl-carousel__img" src="~/images/cartton.jpg" alt="Slide 1">
+            </figure>
+
+            <figure class="pl-carousel__slide" id="slide-2">
+                <img class="pl-carousel__img" src="~/images/culinary-arts.webp" alt="Slide 2">
+            </figure>
+
+            <figure class="pl-carousel__slide" id="slide-3">
+                <img class="pl-carousel__img" src="~/images/BIT-_-MVIC-_-Feature-Image.webp" alt="Slide 3">
+            </figure>
+        </div>
+
+        <!-- Controls (no JS, anchor-based) -->
+        <div class="pl-carousel__controls" aria-label="Carousel controls">
+            <a class="pl-carousel__btn" href="#slide-1" aria-label="Go to slide 1">1</a>
+            <a class="pl-carousel__btn" href="#slide-2" aria-label="Go to slide 2">2</a>
+            <a class="pl-carousel__btn" href="#slide-3" aria-label="Go to slide 3">3</a>
+        </div>
+    </section>
+
+    <h3>HTML</h3>
+
+    <pre class="sg-code"><code>
+&lt;section class="pl-carousel" aria-label="Image carousel"&gt;
+  &lt;div class="pl-carousel__viewport"&gt;
+    &lt;figure class="pl-carousel__slide" id="slide-1"&gt;
+      &lt;img class="pl-carousel__img" src="image1.webp" alt="Slide 1"&gt;
+    &lt;/figure&gt;
+    &lt;figure class="pl-carousel__slide" id="slide-2"&gt;
+      &lt;img class="pl-carousel__img" src="image2.webp" alt="Slide 2"&gt;
+    &lt;/figure&gt;
+    &lt;figure class="pl-carousel__slide" id="slide-3"&gt;
+      &lt;img class="pl-carousel__img" src="image3.webp" alt="Slide 3"&gt;
+    &lt;/figure&gt;
+  &lt;/div&gt;
+
+  &lt;div class="pl-carousel__controls"&gt;
+    &lt;a class="pl-carousel__btn" href="#slide-1" aria-label="Go to slide 1"&gt;1&lt;/a&gt;
+    &lt;a class="pl-carousel__btn" href="#slide-2" aria-label="Go to slide 2"&gt;2&lt;/a&gt;
+    &lt;a class="pl-carousel__btn" href="#slide-3" aria-label="Go to slide 3"&gt;3&lt;/a&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+  </code></pre>
+</section>
+
+
+
+
+<section class="sg-section">
+    <h1>Hero Section</h1>
+
+    <h2>Preview</h2>
+
+    <section class="hero">
+        <img src="/images/hero-image.webp" class="hero-img" alt="Diploma Programs">
+
+        <div class="hero-overlay"></div>
+
+        <div class="container container--md">
+            <h1 class="hero-title">Diploma Programs</h1>
+            <p class="hero-subtitle">
+                Explore industry-driven diploma courses designed for career success.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#" class="btn btn--primary btn--pill">Apply Now</a>
+                <a href="#" class="btn btn--secondary btn--pill">View Programs</a>
+            </div>
+        </div>
+    </section>
+
+    <h3>HTML</h3>
+
+    <pre class="sg-code"><code>
+&lt;section class="hero hero-diploma"&gt;
+  &lt;div class="hero-overlay"&gt;&lt;/div&gt;
+
+  &lt;div class="container container--md"&gt;
+    &lt;h1 class="hero-title"&gt;Diploma Programs&lt;/h1&gt;
+    &lt;p class="hero-subtitle"&gt;
+      Explore industry-driven diploma courses designed for career success.
+    &lt;/p&gt;
+
+    &lt;div class="hero-actions"&gt;
+      &lt;a href="#" class="btn btn--primary btn--pill"&gt;Apply Now&lt;/a&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+  </code></pre>
+</section>
+
+
+<section class="sg-section">
+    <h1>Program Card</h1>
+
+    <h2>Preview</h2>
+
+    <section class="pl-program-list grid grid--3" style="gap: var(--grid-gap-lg);">
+
+        <article class="pl-program-card">
+
+            <div class="pl-program-card__media">
+                <img src="~/images/cartton.jpg" alt="Program Image" class="pl-program-card__img">
+                <span class="pl-program-card__badge">New Intake</span>
+            </div>
+
+            <div class="pl-program-card__content">
+
+                <h3 class="pl-program-card__title">
+                    Diploma in Information Technology
+                </h3>
+
+                <div class="pl-program-card__meta">
+                    <span>Duration: 2 Years</span>
+                    <span>Level: Diploma</span>
+                </div>
+
+                <p class="pl-program-card__desc">
+                    Industry-focused curriculum designed to prepare students for real-world IT careers.
+                </p>
+
+                <div class="pl-program-card__actions">
+                    <a href="#" class="btn btn--primary btn--pill">View Details</a>
+                </div>
+
+            </div>
+
+        </article>
+
+    </section>
+
+    <h3>HTML</h3>
+
+<pre class="sg-code"><code>
+&lt;article class="pl-program-card"&gt;
+  &lt;div class="pl-program-card__media"&gt;
+    &lt;img src="image.webp" alt="" class="pl-program-card__img"&gt;
+    &lt;span class="pl-program-card__badge"&gt;New Intake&lt;/span&gt;
+  &lt;/div&gt;
+
+  &lt;div class="pl-program-card__content"&gt;
+    &lt;h3 class="pl-program-card__title"&gt;
+      Diploma in IT
+    &lt;/h3&gt;
+
+    &lt;div class="pl-program-card__meta"&gt;
+      &lt;span&gt;Duration: 2 Years&lt;/span&gt;
+      &lt;span&gt;Level: Diploma&lt;/span&gt;
+    &lt;/div&gt;
+
+    &lt;p class="pl-program-card__desc"&gt;
+      Program description...
+    &lt;/p&gt;
+
+    &lt;a href="#" class="btn btn--primary btn--pill"&gt;View Details&lt;/a&gt;
+  &lt;/div&gt;
+&lt;/article&gt;
+</code></pre>
+</section>
+
+
+
+
+<section class="sg-section">
+    <h1>FAQ / Accordion</h1>
+
+    <h2>Preview</h2>
+
+    <section class="accordion section section--light">
+
+        <details class="accordion__item">
+            <summary class="accordion__header">
+                What are the admission requirements?
+            </summary>
+            <div class="accordion__content">
+                <p>
+                    Students must have completed high school and meet English proficiency requirements.
+                </p>
+            </div>
+        </details>
+
+        <details class="accordion__item">
+            <summary class="accordion__header">
+                When does the intake start?
+            </summary>
+            <div class="accordion__content">
+                <p>
+                    We have three intakes per year: January, May, and September.
+                </p>
+            </div>
+        </details>
+
+        <details class="accordion__item">
+            <summary class="accordion__header">
+                Do you provide internship opportunities?
+            </summary>
+            <div class="accordion__content">
+                <p>
+                    Yes, our programs include internship placements with partner industries.
+                </p>
+            </div>
+        </details>
+
+    </section>
+
+    <h3>HTML</h3>
+
+<pre class="sg-code"><code>
+&lt;section class="accordion"&gt;
+
+  &lt;details class="accordion__item"&gt;
+    &lt;summary class="accordion__header"&gt;
+      Question?
+    &lt;/summary&gt;
+    &lt;div class="accordion__content"&gt;
+      Answer...
+    &lt;/div&gt;
+  &lt;/details&gt;
+
+&lt;/section&gt;
+</code></pre>
+
+</section>
+
+
+<section class="sg-section">
+    <h1>Stats Section</h1>
+
+    <h2>Preview</h2>
+
+    <section class="stats-section" aria-label="College highlights">
+        <div class="stats-grid">
+
+            <article class="stat-card">
+                <div class="stat-value">15+</div>
+                <div class="stat-label">Years of Excellence</div>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-value">5,000+</div>
+                <div class="stat-label">Students Enrolled</div>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-value">98%</div>
+                <div class="stat-label">Placement Support</div>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-value">50+</div>
+                <div class="stat-label">Industry Partners</div>
+            </article>
+
+        </div>
+    </section>
+
+    <h3>HTML</h3>
+
+<pre class="sg-code"><code>
+&lt;section class="stats-section"&gt;
+  &lt;div class="stats-grid"&gt;
+
+    &lt;article class="stat-card"&gt;
+      &lt;div class="stat-value"&gt;15+&lt;/div&gt;
+      &lt;div class="stat-label"&gt;Years of Excellence&lt;/div&gt;
+    &lt;/article&gt;
+
+  &lt;/div&gt;
+&lt;/section&gt;
+</code></pre>
+
+</section>
+
+
+
+<section class="sg-section">
+    <h1>Footer</h1>
+
+    <h2>Preview</h2>
+
+    <!-- CALLBACK STRIP (Preview) -->
+    <section class="callback-strip">
+        <div class="container container--xl">
+            <form class="callback-strip__form">
+
+                <a class="callback-strip__icon" href="#" aria-label="WhatsApp">
+                    <span aria-hidden="true">WA</span>
+                </a>
+
+                <input class="callback-strip__field" type="text" placeholder="Full Name" required />
+                <input class="callback-strip__field" type="tel" placeholder="Contact Number" required />
+
+                <select class="callback-strip__field callback-strip__select" required>
+                    <option value="" selected disabled>Select A Program</option>
+                    <option>BBF</option>
+                    <option>BHM</option>
+                    <option>BIT</option>
+                </select>
+
+                <button type="submit" class="callback-strip__btn">REQUEST A CALLBACK</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER (Preview) -->
+    <footer class="site-footer">
+        <div class="container container--xl">
+
+            <div class="site-footer__grid">
+
+                <section class="site-footer__col">
+                    <h3 class="site-footer__title">About Us</h3>
+                    <p class="site-footer__text">
+                        Unleash Your Potential at Mid-Valley International College (MVIC) - Nepal's Best College for Excellence in Education.
+                    </p>
+                    <a href="#" class="btn btn--primary btn--pill">Learn More</a>
+                </section>
+
+                <section class="site-footer__col">
+                    <h3 class="site-footer__title">Useful Links</h3>
+                    <ul class="site-footer__list">
+                        <li><a class="site-footer__link" href="#">BBF</a></li>
+                        <li><a class="site-footer__link" href="#">BHM</a></li>
+                        <li><a class="site-footer__link" href="#">BIT</a></li>
+                        <li><a class="site-footer__link" href="#">Career</a></li>
+                    </ul>
+                </section>
+
+                <section class="site-footer__col">
+                    <h3 class="site-footer__title">Contact Us</h3>
+                    <ul class="site-footer__meta">
+                        <li><span class="site-footer__meta-ic">📞</span><span>+977-1-4537188, 9841232529</span></li>
+                        <li><span class="site-footer__meta-ic">📍</span><span>Gyaneshwor, Kathmandu</span></li>
+                        <li><span class="site-footer__meta-ic">✉️</span><a class="site-footer__link" href="mailto:info@midvalley.edu.np">info@midvalley.edu.np</a></li>
+                    </ul>
+                </section>
+
+                <section class="site-footer__col">
+                    <h3 class="site-footer__title">Select A Program</h3>
+                    <select class="site-footer__select">
+                        <option value="" selected disabled>Select a program</option>
+                        <option>BBF</option>
+                        <option>BHM</option>
+                        <option>BIT</option>
+                    </select>
+                    <a href="#" class="btn btn--primary btn--pill">Apply Now</a>
+                </section>
+
+            </div>
+
+            <div class="site-footer__divider"></div>
+
+            <div class="site-footer__bottom">
+                <div class="site-footer__copy">© 2025 Mid-Valley International College. All Rights Reserved.</div>
+            </div>
+        </div>
+    </footer>
+
+    <h2>HTML</h2>
+    <pre class="sg-code"><code>
+&lt;section class="callback-strip"&gt;
+  &lt;div class="container container--xl"&gt;
+    &lt;form class="callback-strip__form"&gt;
+      ...
+    &lt;/form&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;footer class="site-footer"&gt;
+  &lt;div class="container container--xl"&gt;
+    &lt;div class="site-footer__grid"&gt;
+      ...
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/footer&gt;
+  </code></pre>
+</section>
